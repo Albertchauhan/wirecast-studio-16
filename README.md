@@ -70,3 +70,4 @@ Yes. ISO recording runs on a separate pipeline from the encoder, so you can capt
 Wirecast and Wirecast Studio are trademarks of Telestream, LLC. Windows is a trademark of Microsoft Corporation. Feature availability and encoder behavior can differ between builds, so check the release notes for your specific version.
 
 <!-- m:9b7f48238a -->
+
